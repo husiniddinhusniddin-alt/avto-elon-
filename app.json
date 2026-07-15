@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "AutoMarket",
@@ -35,8 +36,7 @@
       ]
     ],
     "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
+      "typedRoutes": true
     }
   }
 }
